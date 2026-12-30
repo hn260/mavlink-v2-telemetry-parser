@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Generated parser outputs
+sample_flight.tlog
+telemetry_summary.json
+flight_path.png
+
+# IDE
+.vscode/
